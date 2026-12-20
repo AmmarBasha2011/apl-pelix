@@ -1,0 +1,20 @@
+{
+  "name": "pelix",
+  "package": "ipopo",
+  "version": "1.0.0",
+  "title": "مكتبة pelix للغة APL",
+  "description": "مكتبة pelix للغة APL. كلمات عربية للغة APL تلف حزمة pelix.",
+  "entry": "pelix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipopo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pelix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pelix"
+}
