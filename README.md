@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة pelix للغة APL
 
 مكتبة pelix للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pelix`.
